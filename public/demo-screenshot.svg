@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Sample suspicious text message screenshot">
+  <rect width="320" height="200" rx="14" fill="#f1f5f9"/>
+  <rect x="16" y="16" width="288" height="40" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="28" y="42" font-family="system-ui" font-size="14" fill="#0f172a">From: +1 (800) 555-0119</text>
+  <rect x="16" y="68" width="288" height="116" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="28" y="92" font-family="system-ui" font-size="13" fill="#dc2626">URGENT: IRS final notice</text>
+  <text x="28" y="114" font-family="system-ui" font-size="12" fill="#0f172a">Pay $899 in gift cards within</text>
+  <text x="28" y="132" font-family="system-ui" font-size="12" fill="#0f172a">24 hours or a warrant will be</text>
+  <text x="28" y="150" font-family="system-ui" font-size="12" fill="#0f172a">issued. Click suspicious-link.tk</text>
+  <text x="28" y="170" font-family="system-ui" font-size="12" fill="#0f172a">Do not tell anyone.</text>
+</svg>
