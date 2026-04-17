@@ -1,0 +1,74 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model ScamAnalysis {
+  id                String   @id @default(uuid())
+  message           String
+  sourceType        String
+  riskScore         Int
+  riskLevel         String
+  summary           String
+  redFlags          String
+  recommendedAction String
+  safeReply         String?
+  confidence        Float
+  createdAt         DateTime @default(now())
+}
+
+model TutorSession {
+  id                String   @id @default(uuid())
+  question          String
+  answer            String
+  steps             String
+  mode              String
+  safetyNote        String?
+  followUpQuestions String
+  createdAt         DateTime @default(now())
+}
+
+model PracticeScenario {
+  id            String   @id @default(uuid())
+  slug          String   @unique
+  title         String
+  category      String
+  description   String
+  steps         String
+  encouragement String
+  difficulty    String
+  createdAt     DateTime @default(now())
+}
+
+model SafetyTip {
+  id            String   @id @default(uuid())
+  slug          String   @unique
+  title         String
+  category      String
+  summary       String
+  content       String
+  keyTakeaways  String
+  createdAt     DateTime @default(now())
+}
+
+model AccessibilitySettings {
+  id             String   @id @default("singleton")
+  textSize       String   @default("medium")
+  highContrast   Boolean  @default(false)
+  voiceEnabled   Boolean  @default(false)
+  reducedMotion  Boolean  @default(false)
+  updatedAt      DateTime @updatedAt
+}
+
+model HistoryEntry {
+  id        String   @id @default(uuid())
+  type      String
+  title     String
+  preview   String
+  payload   String
+  createdAt DateTime @default(now())
+}
