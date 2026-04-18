@@ -4,10 +4,6 @@
 
 SeniorShield Companion gives senior citizens one trustworthy place to **check a suspicious message**, **ask a tech question in plain English**, and **practice common digital tasks**. Everything is built with oversized controls, strong contrast, optional voice input/output, and a calm visual tone designed for senior centers, libraries, and family helpers.
 
-![Hero placeholder](./public/logo.svg)
-
-> _Screenshots placeholder — add screenshots of `/`, `/scam-checker`, `/tutor`, `/practice`, `/library`, `/history`, `/settings`, and `/demo` here when running the app._
-
 ## Features
 
 - **Senior-friendly home dashboard** with three calm primary actions and a trust banner.
